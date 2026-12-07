@@ -3,7 +3,7 @@
 A web application that uses a trained machine learning model to estimate whether a person's health and lifestyle answers look similar to people who reported diabetes. It is a screening aid, **not a medical diagnosis**.
 
 **Course:** CPE ELEC 1 - CpE Elective 1 (Final Project)  
-**Student:** TORRECAMPO
+**Students:** TORRECAMPO, LACRE, ANTOLIHAO
 
 ## 1. Problem
 
