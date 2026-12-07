@@ -87,7 +87,3 @@ Push the repository to GitHub, then create an app on Streamlit Community Cloud, 
 - **Limited target variable.** A person is labeled 1 only if they reported being told they have diabetes or prediabetes. People with undiagnosed diabetes are labeled 0, so the model learns who reports a diagnosis, not who truly has the disease.
 - **Scores are not probabilities.** See the section on how the scores should be interpreted above.
 - **Survey data from 2015.** Patterns may have changed.
-
-## 8. AI tools used
-
-Claude (Anthropic) was used to help plan the project, write and review code, and draft documentation. The student ran the notebook, tested the application and is able to explain the code, data, model and results.
